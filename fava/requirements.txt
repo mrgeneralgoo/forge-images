@@ -5,7 +5,7 @@
 fava==1.31
 beancount==3.2.3
 fava-dashboards==2.0.3
-a2wsgi==1.10.10
+a2wsgi==1.10.11
 anyio==4.16.0
 starlette==1.10.0
 uvicorn==0.55.0
