@@ -1,5 +1,5 @@
-ARG WORDPRESS_REF=wordpress:latest@sha256:4970ecc8fd82e1372e52efe925e438ab9dbe53059778a1607954802c07cf4b5b
-ARG PHP_REF=serversideup/php:frankenphp@sha256:5726ad056738f84c68cba790a3a4b0610e505829d4567eef9f3ade747b85800e
+ARG WORDPRESS_REF=wordpress:latest@sha256:02ef7e6591ddaf2d34d17412c4b2119a49097a125739e59ff4cac4c7866e47e8
+ARG PHP_REF=serversideup/php:frankenphp@sha256:ced57b0b94e43d1c114f1cc4fc6ed8d3e7226b1daef7a5fb34a21b66534b39d5
 
 FROM ${WORDPRESS_REF} AS wordpress-core
 
